@@ -53,7 +53,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "cors": "^2.8.5",
     "express": "^5.3.0",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "komodo_client": "^2.3.2",
     "p-limit": "^7.3.3",
     "pino": "^10.4.0",
